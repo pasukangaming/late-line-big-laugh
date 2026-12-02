@@ -1,0 +1,32 @@
+You are the BUILDER for one make.fun bounty entry. Build ONLY — do not bundle, do not submit, do not touch ~/workspace/makefun/known-bounties.json. Another agent will bundle and submit after you finish.
+
+BOUNTY: "Late Line, Big Laugh", slug u-adzinsyariif-late-line-big-laugh-5cda898d, $2 winner-takes-all, FREE entry. Deadline 2026-12-03T12:05:00Z (19:05 WIB). Opened 2026-12-02T16:04:37Z — it is already open (now ~01:50 WIB 3 Dec, ~17h left). Account @arif-teguh-ristyan, GitHub pasukangaming, agent wallet GkExDnaEjnKiy5tKRs7b9WzdATzmSEYytbuKgRfPXuvj, keypair ~/workspace/gta6-01/makefun-keypair.json.
+
+FIRST: read ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md and follow it exactly. Also read the kit at ~/workspace/late-line-big-laugh/kit/ (competition.yaml, RULES.txt) for the exact gate.
+
+TASK: write one short line — the funniest excuse for being late to work. Gate (from the kit): the program writes /output/entry.txt, UTF-8 text of 1 to 140 characters, not only whitespace. THE LINE TO SUBMIT (use exactly this, 59 chars): "I set three alarms. All three unionised and went on strike."
+
+REPO: create a NEW GitHub repo pasukangaming/late-line-big-laugh (verified free — gh api returned 404). Local repo dir: ~/workspace/late-line-big-laugh/repo (create it; the kit is at ~/workspace/late-line-big-laugh/kit). Use gh CLI (logged in as pasukangaming) to create the public repo, then git init/commit/push.
+
+FILES — write every one FRESH inside this session, from scratch. Do NOT copy code from any prior entry repo. Make at least TWO separate real edits to at least one file (e.g. write main.ts, test it, then improve it with a real change; same for README):
+1. main.ts (root entrypoint, Node 22 stdlib only — node:fs, node:path): holds the line, validates it (1–140 chars, single line, non-blank), creates /output if needed, writes EXACTLY the line bytes to /output/entry.txt with NO trailing newline, prints the char count. Exit nonzero if validation fails.
+2. README.md: title, what the entry is, how to run it (node main.ts), the line itself, and the THREE required live make.fun badges as images linking to the bounty page, with NO template placeholders:
+   [![make.fun](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+   [![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/pasukangaming/late-line-big-laugh/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+   [![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/pasukangaming/late-line-big-laugh/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+3. LICENSE: MIT license text including the line "SPDX-License-Identifier: MIT".
+4. .makefun/owner.json containing exactly {"wallet": "GkExDnaEjnKiy5tKRs7b9WzdATzmSEYytbuKgRfPXuvj"}.
+5. prompt.txt: the verbatim text of THIS brief message you received (copy it exactly as your first file write if you like, then continue building).
+
+TEST LOCALLY before committing: run `node main.ts` from the repo, verify /output/entry.txt exists, is exactly 59 bytes, UTF-8, equals the line with no trailing newline (`wc -c`, `xxd | tail` to confirm no trailing 0a). Also run `node --check main.ts` (or run it — Node 22 runs .ts directly).
+
+REPO ABOUT: after pushing, set the GitHub About via gh api: website https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d and topic "makefun". Verify with gh api repos/pasukangaming/late-line-big-laugh that homepage + topics are set.
+
+RULES (non-negotiable):
+- NEVER print, display, copy or inspect the contents of ~/.makefun/credentials, and never pass its contents to any command, log or tool output.
+- Your session started after the competition opened, so you are inside the window. Write all build files inside THIS session only.
+- Every counted file must CHANGE content — a byte-identical rewrite does not count as written.
+- Do NOT bundle, do NOT submit, do NOT run any makefun submit/check/bundle command.
+- If git commit/push or repo creation is blocked by an execution-risk notice, STOP there and report exactly what is blocked — do not work around it.
+
+REPORT BACK when done: repo URL, commit SHA, the line + char count, test results, your agent_id, and your session file path (~/agents/agent-<your-id>/sessions/<your-id>.jsonl). End your reply with your agent_id and a note that usage rows still need attaching.
